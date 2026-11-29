@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBER CLASH — Twin Flame Duel</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1b0f2e; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, sans-serif;
+    color: #fff3d6;
+  }
+  canvas {
+    width: min(1280px, 100vw);
+    height: auto;
+    display: block;
+    background: #1b0f2e;
+    box-shadow: 0 0 60px rgba(255, 90, 31, 0.25);
+  }
+  p { margin: 10px 0 0; font-size: 14px; opacity: 0.8; text-align: center; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<p>EMBER CLASH — Twin Flame Duel · P1: A/D move, W jump, S block, F/G/H attacks · P2: arrows + , . / · R rematch · Esc pause · M mute · H help</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
